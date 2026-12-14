@@ -1,0 +1,2 @@
+# No packages needed: app.py uses only the Python standard library.
+# Vercel still looks for this file to know the project is Python.
